@@ -4,7 +4,7 @@
   --text: #111827;
   --muted: #6b7280;
   --line: #e5e7eb;
-  --accent: #6d5efc;
+  --accent: #1d4ed8;
   --accent-2: #111827;
   --shadow: 0 16px 40px rgba(17, 24, 39, 0.08);
   --radius: 22px;
@@ -192,15 +192,6 @@ button {
   margin-top: 24px;
 }
 
-.about {
-  padding-bottom: 60px;
-}
-
-.about p {
-  max-width: 760px;
-  color: var(--muted);
-}
-
 .footer {
   padding: 28px 24px 40px;
   color: var(--muted);
@@ -374,4 +365,8 @@ button {
   color: white;
   border-color: var(--accent);
   box-shadow: 0 8px 24px rgba(109, 94, 252, 0.2);
+}
+
+section#about p {
+  text-align: justify;
 }
